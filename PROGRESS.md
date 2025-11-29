@@ -24,7 +24,7 @@ select table from ui > from file> uploaded all data  files from anshu lamba git 
 heiracry: project>connection>
 dbt init: to creating project name >Your new dbt project "nit_dbt" was created!
 select database: snowflake>
-account (https://<this_value>.snowflakecomputing.com): lmvvrkl-dv27771  (specific value)
+account (https://<this_value>.snowflakecomputing.com): <your-account-identifier>
 using snow flake ui go to account details and get useraname, passwoord , role,warehouse
 in snowflake if warehouse is suspend then
     show warehouses: to see how many warehouses are available
