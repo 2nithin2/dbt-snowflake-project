@@ -175,7 +175,7 @@ To verify you're in the correct environment:
 
 ```bash
 uv run python -c "import sys; print(sys.prefix)"
-# Should print: D:\DBT\.venv
+# Should print: <your-project-path>/.venv
 ```
 
 ## 📝 Contributing
