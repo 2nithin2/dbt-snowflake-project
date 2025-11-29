@@ -36,7 +36,7 @@ example:
         database (default database that dbt will build objects in): DBT_YOUTUBE_AL
         schema (default schema that dbt will build objects in): SOURCE
         threads (1 or more) [1]: 1
-        19:56:48  Profile nit_dbt written to C:\Users\nithi\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+        19:56:48  Profile nit_dbt written to ~/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
 cd nit_dbt: changed directory to project
 result: failed 
 status 
